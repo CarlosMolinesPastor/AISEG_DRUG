@@ -1,0 +1,39 @@
+[project]
+name = "aiseg-drugs"
+version = "0.1.0"
+description = "A tool for drugs consulting"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "karlinux", email = "karlinux47@gmail.com" }
+]
+dependencies = [
+  "flet>=0.80.0,<0.81.0",
+]
+
+[tool.flet]
+org = "aiseg.karlinux.com"
+product = "Aiseg Drug"
+company = "Aiseg"
+copyright = "Copyright (C) 2026 by karlinux"
+
+[tool.flet.app]
+path = "src"
+
+[tool.flet.app.boot_screen]
+show = true
+message = "Preparando la Aiseg Drug para su primer lanzamiento"
+
+[tool.flet.app.android]
+permissions = ["android.permission.INTERNET"]
+
+[tool.uv]
+dev-dependencies = [
+    "flet>=0.80.0,<0.81.0",
+]
+
+[tool.poetry]
+package-mode = false
+
+[tool.poetry.group.dev.dependencies]
+flet = ">=0.80.0,<0.81.0"
